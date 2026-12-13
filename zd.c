@@ -1,19 +1,15 @@
-#define _CRT_SECURE_NO_WARNINGS
 #include <stdio.h>
-#include <stdlib.h>
 #include <locale.h>
-int main() {
+
+int main(void) {
     setlocale(LC_ALL, "RUS");
-    int A, B, C;
-    printf("=== ОПРЕДЕЛЕНИЕ ПРАВА ПЕРВОГО ХОДА ===\n");
-    printf("Введите два целых числа (номера команд А и В): ");
-    scanf("%d %d", &A, &B);
-    C = ((A % 2 == 0 && B % 2 != 0) || (A % 2 != 0 && B % 2 == 0));
-    if (C) {
-        printf("Право первого хода получено (1 - да).\n");
-    }
-    else {
-        printf("Права первого хода нет (0 - нет).\n");
-    }
+    int a, b;
+    int c;
+    printf("Р’РІРµРґРёС‚Рµ РЅРѕРјРµСЂ РєРѕРјР°РЅРґС‹ A: ");
+    scanf("%d", &a);
+    printf("Р’РІРµРґРёС‚Рµ РЅРѕРјРµСЂ РєРѕРјР°РЅРґС‹ B: ");
+    scanf("%d", &b);
+    condition = ((a % 2 == 0) && (b % 2 != 0)) || ((a % 2 != 0) && (b % 2 == 0));
+    printf("РџСЂР°РІРѕ РїРµСЂРІРѕРіРѕ С…РѕРґР° (1 - РґР°, 0 - РЅРµС‚): %d\n", c);
     return 0;
 }
